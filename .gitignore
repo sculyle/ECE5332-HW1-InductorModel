@@ -1,0 +1,8 @@
+# MATLAB autosave files
+*.asv
+
+# ODE45 model
+ODE45rlcmodel.m
+
+# Word temp files
+~$*.docx
